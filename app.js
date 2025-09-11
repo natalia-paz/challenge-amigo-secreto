@@ -1,12 +1,12 @@
 // El principal objetivo de este desafío es fortalecer tus habilidades en lógica de programación. Aquí deberás desarrollar la lógica para resolver el problema.
 
-//Array que almacena los nombres de los amigos.
+// 1. Array que almacena los nombres de los amigos.
 let nombresAmigos = [];
 
-//Función que agrega un nombre al array de amigos.
+// 2. Función que agrega un nombre al array nombreAmigos.
 function agregarAmigo() {
 
-    //Captura el valor del input y lo agrega al array.
+    //Captura el texto ingresado y lo agrega al array.
     let nombreIngresado = document.getElementById("amigo").value;
 
     //Muestra una alerta si el input está vacío y agrega el nombre al array si no lo está.
@@ -18,4 +18,24 @@ function agregarAmigo() {
 
     //Limpia el input después de agregar el nombre.
     document.getElementById("amigo").value = "";
+
+    //Llama a la función para mostrar la lista actualizada de amigos.
+    mostrarAmigosLista();
+}
+
+// 3. Función que recorre el array nombresAmigos y agrega los nombre a una lista.
+function mostrarAmigosLista() {
+
+    //Selecciona la lista en el HTML.
+    let lista = document.getElementById("listaAmigos");
+
+    //Limpia la lista antes de mostrar los nombres.
+    lista.innerHTML = "";
+
+    //Recorre el array y crea un elemento de lista por cada nombre.
+    for (let i = 0; i < nombresAmigos.length; i++) {
+        let li = document.createElement("li");
+        li.textContent = nombresAmigos[i];
+        lista.appendChild(li);
+    }
 }
