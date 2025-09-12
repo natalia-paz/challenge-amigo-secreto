@@ -39,3 +39,19 @@ function mostrarAmigosLista() {
         lista.appendChild(li);
     }
 }
+
+// 4. Función para sortear un amigo al azar almacenado en el array nombresAmigos.
+function sortearAmigo() {
+    //Verifica que el array no esté vacío y tenga al menos dos nombres.
+    if (nombresAmigos.length <= 1) {
+        
+        alert("Por favor, agrega al menos dos nombres.");
+    } else {
+        //Se elige una posición al azar del array.
+        let resultado = Math.floor(Math.random() * nombresAmigos.length);
+
+        //Se muestra el resultado en el HTML.
+        let sorteo = document.getElementById("resultado");
+        sorteo.innerHTML = nombresAmigos[resultado];
+    }
+}
