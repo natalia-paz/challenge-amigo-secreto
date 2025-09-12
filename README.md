@@ -1,43 +1,35 @@
-🎲 Sorteo de Amigos 🎁
+<h1>🎲 Aplicación sorteo amigo secreto 🎁</h1> 
 
-Esta es una aplicación web sencilla para organizar un sorteo para el juego "amigo secreto".
-Con ella puedes:
-✅ Agregar los nombres de tus amigos.
-✅ Ver la lista en pantalla.
-✅ Realizar un sorteo al azar para elegir a uno.
+<p>Esta es una aplicación web sencilla para organizar un sorteo para el juego "amigo secreto".</p>
 
-❓ Cómo se usa
+<h3>Con ella puedes:</h3>
 
-Agrega nombres a la lista:
+- ✅ Agregar los nombres de tus amigos.
+- ✅ Ver la lista en pantalla.
+- ✅ Realizar un sorteo al azar para elegir a uno.
 
-Escribe un nombre en el cuadro de texto.
+<h2>🗒️ ¿Cómo se usa?</h2>
 
-Haz clic en el botón "añadir".
+- Escribe un nombre en el cuadro de texto y haz click en el botón "añadir".
 
-Repite este paso hasta que todos los amigos estén en la lista.
+- Repite este paso hasta que todos los amigos que quieras sortear estén en la lista.
 
-Revisa la lista de amigos:
+- Si escribes un nombre vacío, la aplicación te pedirá que ingreses un valor válido.
 
-Los nombres aparecerán en una lista en pantalla.
+- Para realizar el sorteo haz click en el botón "sortear amigo".
 
-Si escribes un nombre vacío, la aplicación te pedirá que ingreses un valor válido.
+- La aplicación elegirá automáticamente un nombre al azar de la lista.
 
-Realiza el sorteo:
+- El nombre sorteado aparecerá destacado en la pantalla.
 
-Haz clic en el botón "sortear amigo".
+<h2>📌 Reglas</h2>
 
-La aplicación elegirá automáticamente un nombre al azar de la lista.
+- Debes ingresar al menos dos nombres para poder realizar el sorteo.
 
-El nombre sorteado aparecerá destacado en la pantalla.
+- No hay límite de participantes, puedes agregar todos los nombres que quieras.
 
-📌 Reglas
+- Cada nombre ingresado queda guardado en la lista hasta que cierres o recargues la página.
 
-Debes ingresar al menos dos nombres para poder realizar el sorteo.
+<h2>🎯 Objetivo</h2>
 
-No hay límite de participantes, puedes agregar todos los nombres que quieras.
-
-Cada nombre ingresado queda guardado en la lista hasta que cierres o recargues la página.
-
-🎯 Objetivo
-
-Facilitar la organización de un sorteo de amigos de manera rápida, simple y divertida.
+- Facilitar la organización de un sorteo de amigos de manera rápida, simple y divertida.
